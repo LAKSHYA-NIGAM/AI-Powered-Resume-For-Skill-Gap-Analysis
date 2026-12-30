@@ -10,7 +10,7 @@ import re
 import nltk
 from nltk.corpus import stopwords
 from nltk.tokenize import word_tokenize
-from PyPDF2 import PdfReader
+from pypdf import PdfReader
 import io
 
 # Download required NLTK data (runs only once)
